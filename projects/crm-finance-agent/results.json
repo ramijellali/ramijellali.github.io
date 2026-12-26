@@ -1,0 +1,84 @@
+{
+ "deals_per_seed": 2000,
+ "faults": {
+  "lost_request": 0.05,
+  "lost_reply": 0.05,
+  "crash": 0.01
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "plain": {
+    "wrong_deals": 275,
+    "billed_twice": 107,
+    "overbilled_usd": 749426
+   },
+   "runtime": {
+    "wrong_deals": 0,
+    "billed_twice": 0,
+    "overbilled_usd": 0,
+    "unfinished": 0
+   }
+  },
+  {
+   "seed": 1,
+   "plain": {
+    "wrong_deals": 283,
+    "billed_twice": 122,
+    "overbilled_usd": 878436
+   },
+   "runtime": {
+    "wrong_deals": 0,
+    "billed_twice": 0,
+    "overbilled_usd": 0,
+    "unfinished": 0
+   }
+  },
+  {
+   "seed": 2,
+   "plain": {
+    "wrong_deals": 291,
+    "billed_twice": 125,
+    "overbilled_usd": 854484
+   },
+   "runtime": {
+    "wrong_deals": 0,
+    "billed_twice": 0,
+    "overbilled_usd": 0,
+    "unfinished": 0
+   }
+  },
+  {
+   "seed": 3,
+   "plain": {
+    "wrong_deals": 284,
+    "billed_twice": 132,
+    "overbilled_usd": 853694
+   },
+   "runtime": {
+    "wrong_deals": 0,
+    "billed_twice": 0,
+    "overbilled_usd": 0,
+    "unfinished": 0
+   }
+  },
+  {
+   "seed": 4,
+   "plain": {
+    "wrong_deals": 270,
+    "billed_twice": 116,
+    "overbilled_usd": 951942
+   },
+   "runtime": {
+    "wrong_deals": 0,
+    "billed_twice": 0,
+    "overbilled_usd": 0,
+    "unfinished": 0
+   }
+  }
+ ],
+ "wrong_deals_pct": {
+  "plain": 14.03,
+  "runtime": 0.0
+ }
+}
